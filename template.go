@@ -232,7 +232,7 @@ func addHelmRepos(path string) error {
 	return nil
 }
 
-// HelmChart contains all metadata of an helm chart
+// HelmChart contains all metadata of a helm chart
 type HelmChart struct {
 	Dependencies []HelmDependency `yaml:"dependencies"`
 }

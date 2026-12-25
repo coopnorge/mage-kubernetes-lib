@@ -119,7 +119,7 @@ func getArgoCDAuth() ([]string, error) {
 	} else {
 		err := sh.Run("argocd", "context")
 		if err != nil {
-			fmt.Println("Make use '$HOME/.argocd' is mounted to /root/.config/ or use ARGOCD_API_TOKEN and ARGOCD_SERVER environment variable")
+			fmt.Println("Make sure '$HOME/.argocd' is mounted to /root/.config/ or use ARGOCD_API_TOKEN and ARGOCD_SERVER environment variables")
 			return nil, err
 		}
 	}
