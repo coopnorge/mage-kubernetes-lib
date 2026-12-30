@@ -7,7 +7,7 @@ import (
 	"github.com/magefile/mage/mg" // mg contains helpful utility functions, like Deps
 )
 
-// Validate Kubernetes manifests for ArgCD applications related to this repository
+// Validate Kubernetes manifests for ArgoCD applications related to this repository
 func Validate() error {
 	skipKubeScore, err := getBoolEnv("SKIP_KUBE_SCORE", false)
 	if err != nil {
@@ -23,12 +23,12 @@ func Validate() error {
 	return nil
 }
 
-// KubeScore runs kube-score on Kubernetes manifests for ArgCD applications related to this repository
+// KubeScore runs kube-score on Kubernetes manifests for ArgoCD applications related to this repository
 func KubeScore() error {
 	return renderTemplatesAndValidate(true, false, false)
 }
 
-// KubeConform runs kubeconform on Kubernetes manifests for ArgCD applications related to this repository
+// KubeConform runs kubeconform on Kubernetes manifests for ArgoCD applications related to this repository
 func KubeConform() error {
 	return renderTemplatesAndValidate(false, false, true)
 }

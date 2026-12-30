@@ -5,7 +5,7 @@ Mage library to support kubernetes related ci
 
 ## Configuring your repository
 
-You can change settings in the repository by manupilating configuration file
+You can change settings in the repository by manipulating the configuration file
 in `.pallet/gitconfig.yaml`
 
 The full definition of the api can be found [here][gitconfig-api-ref]
