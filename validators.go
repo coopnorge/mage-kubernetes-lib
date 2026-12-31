@@ -51,7 +51,7 @@ func kyvernoPoliciesValidator(paths string) error {
 
 func kubeScoreValidator(paths string) error {
 	if paths == "" {
-		fmt.Printf("No files presented to kube-score, skipping")
+		fmt.Println("No files presented to kube-score, skipping")
 		return nil
 	}
 	cmdOptions := []string{
@@ -69,7 +69,7 @@ func kubeScoreValidator(paths string) error {
 
 func kubeConformValidator(paths string, schemaSelection string) error {
 	if paths == "" {
-		fmt.Printf("No files presented to kubeconform, skipping")
+		fmt.Println("No files presented to kubeconform, skipping")
 		return nil
 	}
 	cmdOptions := []string{
