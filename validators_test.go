@@ -90,3 +90,19 @@ func TestGetBoolEnv(t *testing.T) {
 		}
 	}
 }
+
+func Example_skippedValidators() {
+	if err := kubeScoreValidator(""); err != nil {
+		panic(err)
+	}
+	if err := kubeConformValidator("", "api-platform"); err != nil {
+		panic(err)
+	}
+	if err := kyvernoPoliciesValidator(""); err != nil {
+		panic(err)
+	}
+	// Output:
+	// No files presented to kube-score, skipping
+	// No files presented to kubeconform, skipping
+	// No rendered templates provided for validation, skipping.
+}
